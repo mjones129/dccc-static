@@ -27,6 +27,23 @@ footer {
   background-color: #1e1e1e;
 }
 
+@media screen and (min-width: 768px) and (max-width: 1499px) {
+  footer .footer-column {
+    flex: 0 0 50%;
+    max-width: 50%;
+  }
+}
+
+@media screen and (min-width: 1500px) {
+  footer .footer-column {
+    margin-bottom: 0;
+  }
+
+  footer .footer-logo {
+    text-align: center;
+  }
+}
+
 .slide-btn {
   padding: 1rem;
   background-color: #fad02c;
