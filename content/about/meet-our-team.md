@@ -48,22 +48,19 @@ bio = "I grew up in Upstate New York and then moved to Washington, DC. Marcel an
 +++
 
 {{< listgroup Elders >}}
-Brad Hopkins
-Jason Long
-Dennis Piety
-Shayne Trebour
 Keith Smith
+Jason Long
 Bill Williams
+Bradley Hopkins
+Shayne Trebour
+Vic Wozniak
 {{< /listgroup >}}
 
 {{< listgroup Deacons >}}
-Chris Carrillo
 Fred George
 Wes Merchant
-Jesse O'Berry
 Josh Southard
 Marcel Tayamen
-Scott Tyree
-Jack Van Allen
 Rick Walker
+Tim Harper
 {{< /listgroup >}}
